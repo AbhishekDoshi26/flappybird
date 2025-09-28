@@ -228,7 +228,7 @@ export default function SkyHopperGame() {
               <p className="text-7xl font-bold text-primary">{score}</p>
             </CardHeader>
             <CardContent>
-              <Button onClick={resetGame} size="lg">Restart</Button>
+              <Button onClick={resetGame} size="lg" variant="destructive">Restart</Button>
             </CardContent>
           </Card>
         </div>
